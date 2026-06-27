@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.py[cod]
+*.so
+*.exe
+*.dll
+*.pyd
+.ipynb_checkpoints/
+node_modules/
+.git/
+.DS_Store
+*.rar
+*.zip
+*.7z
